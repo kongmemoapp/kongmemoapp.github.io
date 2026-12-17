@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>재밌는천자문 획순 데이터 · Stroke Order Data</title>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<main>
+<p class="crumb"><a href="../../">kongmemoapp</a> · <a href="#en">English</a></p>
+<h1>재밌는천자문 획순 데이터</h1>
+<p class="lead">앱의 획순 애니메이션에 쓰는 데이터와 출처, 라이선스</p>
+
+<p>재밌는천자문 앱(Android)의 획순 애니메이션은 공개 자료인 <a href="https://github.com/skishore/makemeahanzi">Make Me a Hanzi</a>의 <code>graphics.txt</code>를 가공해 사용합니다. 원본 데이터는 <a href="ARPHICPL.TXT">Arphic Public License</a>를 따르며, 이 라이선스에 따라 앱에 넣은 수정본을 여기에 공개합니다.</p>
+
+<h2>파일</h2>
+<ul>
+<li><a href="stroke_order.jsonl">stroke_order.jsonl</a> — 앱에 들어 있는 수정본 획순 데이터 (914자)</li>
+<li><a href="ARPHICPL.TXT">ARPHICPL.TXT</a> — Arphic Public License 원문</li>
+<li><a href="build_stroke_order.py">build_stroke_order.py</a> — 원본에서 수정본을 만드는 스크립트</li>
+</ul>
+
+<h2>수정 내용</h2>
+<ul>
+<li>원본: Make Me a Hanzi <code>graphics.txt</code> (<a href="https://github.com/skishore/makemeahanzi">github.com/skishore/makemeahanzi</a>)</li>
+<li>천자문 1,000자 가운데 원본에 있고, 획 수가 앱의 글자 데이터와 같은 914자만 남겼습니다. 남긴 각 줄은 원본 그대로이며 고치지 않았습니다.</li>
+<li>파일 첫 줄에 수정 사실과 날짜를 적은 고지를 넣었습니다.</li>
+<li>수정일: 2026-12-17</li>
+</ul>
+<p>이 파일은 Arphic Public License에 따라 누구나 자유롭게 복사, 수정, 재배포할 수 있습니다. 원본과 마찬가지로 어떠한 보증도 하지 않습니다.</p>
+
+<h2>획순에 관한 안내</h2>
+<p>원본 데이터의 획순은 중국 표준을 따르므로 국내 교재의 획순과 다를 수 있습니다. 데이터가 없거나 글자 모양이 국내 기준과 다른 86자는 앱에서 "획순 정보 없음"으로 표시합니다.</p>
+
+<p class="meta">문의: <a href="mailto:kongmemoapp@gmail.com">kongmemoapp@gmail.com</a></p>
+
+<h1 id="en" lang="en" style="margin-top:2.4em">Stroke Order Data</h1>
+<div lang="en">
+<p class="lead">Data, source and license of the stroke order animation in the app</p>
+
+<p>The stroke order animation in the Android app 재밌는천자문 (Thousand Character Classic) uses a modified version of <code>graphics.txt</code> from <a href="https://github.com/skishore/makemeahanzi">Make Me a Hanzi</a>. The original data is licensed under the <a href="ARPHICPL.TXT">Arphic Public License</a>, and the modified version shipped in the app is made freely available here under the same license.</p>
+
+<h2>Files</h2>
+<ul>
+<li><a href="stroke_order.jsonl">stroke_order.jsonl</a> — the modified stroke order data in the app (914 characters)</li>
+<li><a href="ARPHICPL.TXT">ARPHICPL.TXT</a> — the Arphic Public License</li>
+<li><a href="build_stroke_order.py">build_stroke_order.py</a> — the script that produces the modified file from the original</li>
+</ul>
+
+<h2>Modifications</h2>
+<ul>
+<li>Original: Make Me a Hanzi <code>graphics.txt</code></li>
+<li>Only the 914 characters of the Thousand Character Classic that are in the original data and whose stroke count matches the app's character data were kept. Each kept line is unchanged.</li>
+<li>A notice stating the modification and its date was added as the first line of the file.</li>
+<li>Modified on 2026-12-17.</li>
+</ul>
+<p>Anyone may copy, modify and redistribute this file under the terms of the Arphic Public License. Like the original, it comes with no warranty.</p>
+</div>
+</main>
+</body>
+</html>
